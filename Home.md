@@ -1,1 +1,1 @@
-[mysite](https://voark277-dot.github.io/mysite/)
+https://voark277-dot.github.io/mysite/
